@@ -38,14 +38,6 @@ def index():
 
     # ... your GET handler or template rendering here ...
 
-    return '''
-        <h1>Welcome!</h1>
-        <form method="POST">
-            Name: <input type="text" name="name"><br>
-            City: <input type="text" name="city"><br>
-            <input type="submit" value="Submit">
-        </form>
-    '''
 
 if __name__ == "__main__":
     import os
